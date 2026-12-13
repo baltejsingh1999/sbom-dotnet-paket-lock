@@ -1,0 +1,7 @@
+source https://api.nuget.org/v3/index.json
+storage: none
+framework: net8.0
+
+nuget Newtonsoft.Json 13.0.3
+nuget Polly 8.4.0
+nuget Serilog 3.1.1

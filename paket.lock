@@ -1,0 +1,9 @@
+STORAGE: NONE
+RESTRICTION: == net8.0
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Newtonsoft.Json (13.0.3)
+    Polly (8.4)
+      Polly.Core (>= 8.4)
+    Polly.Core (8.9.1)
+    Serilog (3.1.1)
